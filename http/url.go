@@ -5,7 +5,7 @@ import (
 	"net/url"
 	"strconv"
 	"strings"
-	"vidii/model"
+	"github.com/woeoio/vidii/model"
 )
 
 // ParseURL 解析URL并返回其各个组件

@@ -1,8 +1,8 @@
 package vidii
 
 import (
-	"vidii/http"
-	"vidii/json"
+	"github.com/woeoio/vidii/http"
+	"github.com/woeoio/vidii/json"
 )
 
 var LastError string

@@ -1,4 +1,4 @@
-module vidii
+module github.com/woeoio/vidii
 
 go 1.24.0
 
